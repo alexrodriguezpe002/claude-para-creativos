@@ -419,7 +419,7 @@ def _stop(project_dir, forced, seen):
     else:
         w(T("  %s\n  no coincide con ningún perfil. Perfiles: %s.\n", "  %s\n  does not match any profile. Profiles: %s.\n")
           % (os.path.abspath(project_dir), known))
-    w(T("  Medir con los números de otro cliente da PASS y FAIL falsos. Elegí uno:\n"
+    w(T("  Medir con los números de otro cliente da PASS y FAIL falsos. Elige uno:\n"
       "    GATES_CLIENT=<cliente> python3 run_gates.py \"<proyecto>\"   (p. ej. una copia en scratch)\n"
       "    GATES_CLIENT=default python3 run_gates.py \"<proyecto>\"    (los números por defecto, a propósito)\n"
       "  (en Windows, py -3 en vez de python3). Si el proyecto está en la carpeta del\n"

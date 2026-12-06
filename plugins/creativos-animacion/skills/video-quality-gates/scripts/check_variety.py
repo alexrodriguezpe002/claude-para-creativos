@@ -115,7 +115,7 @@ def main():
             res.fail("beat-too-long",
                      T("%s dura %.2fs — el máximo es %.1fs", "%s lasts %.2fs — the maximum is %.1fs") % (b["id"], dur, MAX_BEAT_DUR),
                      T("una animación dura lo que dura la frase que ilustra; si el usuario pidió "
-                     "explícitamente que ésta durara más, citá su pedido en el reporte",
+                     "explícitamente que ésta durara más, cita su pedido en el reporte",
                        "an animation lasts as long as the sentence it illustrates; if the user "
                      "explicitly asked for this one to last longer, quote their request in the report"))
 

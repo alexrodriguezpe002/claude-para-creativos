@@ -99,7 +99,7 @@ def _speech_tests(line, install):
     if first:
         if not install:
             line(WARN, T("transcribir", "transcription"),
-                 T("el modelo small de faster-whisper (~490 MB) no está todavía: corré --doctor sin --no-install",
+                 T("el modelo small de faster-whisper (~490 MB) no está todavía: corre --doctor sin --no-install",
                    "faster-whisper's small model (~490 MB) is not here yet: run --doctor without --no-install"))
             return
         print(T("    · bajando el modelo small de faster-whisper (~490 MB, una sola vez)…",
@@ -167,7 +167,7 @@ def _speech_tests(line, install):
                  % (matched, len(TF.SELFTEST_WORDS), secs))
         else:
             line(WARN, "hyperframes asr",
-                 T("HyperFrames no pudo transcribir (%s). No bloquea: creá el proyecto con "
+                 T("HyperFrames no pudo transcribir (%s). No bloquea: crea el proyecto con "
                    "`npx hyperframes init <carpeta> --video <archivo> --skip-transcribe` y después "
                    "`%s \"<video-quality-gates>/scripts/transcribe_fw.py\" \"<carpeta>/<video>\"` escribe el "
                    "mismo transcript.json con faster-whisper",
@@ -275,7 +275,7 @@ def main(argv):
              % P.tilde(P.node_dir()))
         br = rep.get("browser")
         line(OK if br else BAD, T("navegador", "browser"), P.tilde(br) if br else
-             (rep.get("error") or T("ningún Chromium", "no Chromium")) + T(" — instalá Google Chrome",
+             (rep.get("error") or T("ningún Chromium", "no Chromium")) + T(" — instala Google Chrome",
                                                                           " — install Google Chrome"))
     else:
         line(BAD, "playwright", T("sin Node.js no hay medición en el navegador",
@@ -397,7 +397,7 @@ def main(argv):
             continue
         p, how = V.asset(rel, cfg)
         line(OK if p else WARN, "asset", ("%s (%s)" % (rel, how)) if p else
-             T("%s: %s — bajá la carpeta de Drive «%s» y video_config.py set assets_root …",
+             T("%s: %s — baja la carpeta de Drive «%s» y video_config.py set assets_root …",
                "%s: %s — download the Drive folder “%s” and video_config.py set assets_root …")
              % (rel, how, V.ASSETS_DRIVE_NAME))
 

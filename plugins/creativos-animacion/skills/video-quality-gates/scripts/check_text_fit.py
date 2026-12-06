@@ -80,7 +80,7 @@ def main():
                  " · ".join(spills[:6]))
     if offcentre:
         res.warn("text-lines-not-centred",
-                 T("%d bloque(s) de varias líneas sin centrar — revisá que sea a propósito", "%d multi-line block(s) not centred — check that it is on purpose")
+                 T("%d bloque(s) de varias líneas sin centrar — revisa que sea a propósito", "%d multi-line block(s) not centred — check that it is on purpose")
                  % len(offcentre),
                  " · ".join(offcentre[:6]))
 

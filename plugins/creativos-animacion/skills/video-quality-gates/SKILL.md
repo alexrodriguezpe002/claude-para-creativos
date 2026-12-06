@@ -631,7 +631,7 @@ CLB ep3 changes by the pause note only. CLB ep2 (older than the rule too) adds S
 #17 "REFERENCE IT." holding a 0.41 s pause (FAIL) and three cards that open
 0.16–0.64 s before the voice (S1 #90, S5 #10 and #40, WARN), and four of its
 dangling connectors now stand because a measured pause follows them (S2 #27, S5
-#13 and #39, S6 #87). The final line of a blocked run now says "preguntale al
+#13 and #39, S6 #87). The final line of a blocked run now says "pregúntale al
 usuario" and points to "The loop".
 
 Re-measured a third time on 2026-10-03 after the CLE switches (declared entrance,

@@ -1,6 +1,6 @@
 ---
 name: subtitle-audit
-description: "Audit a subtitle/caption file (SRT/VTT) against the video's real audio and report every spelling, accent, punctuation and mishearing error before it reaches a client. Use whenever the user hands over a video plus its subtitle file and asks to check, proofread, review, verify or correct the subtitles — \"revisá los subtítulos\", \"chequeá la ortografía y la puntuación del SRT\", \"¿están bien los captions?\", \"quiero quedar bien con el cliente antes de entregar\", \"corregí el archivo de subtítulos\". Multi-pass: transcribes with faster-whisper, diffs word by word, re-checks every ambiguous spot on isolated and slowed audio, measures pauses and intonation, then splits the findings into objective errors and judgment calls. Writes a corrected copy without touching the original or its timecodes. Tuned for Spanish, voseo included; works for any language faster-whisper supports. Not for creating captions from scratch — that is caption-creator and the per-client caption skills."
+description: "Audit a subtitle/caption file (SRT/VTT) against the video's real audio and report every spelling, accent, punctuation and mishearing error before it reaches a client. Use whenever the user hands over a video plus its subtitle file and asks to check, proofread, review, verify or correct the subtitles — \"revisa los subtítulos\", \"chequea la ortografía y la puntuación del SRT\", \"¿están bien los captions?\", \"quiero quedar bien con el cliente antes de entregar\", \"corrige el archivo de subtítulos\". Multi-pass: transcribes with faster-whisper, diffs word by word, re-checks every ambiguous spot on isolated and slowed audio, measures pauses and intonation, then splits the findings into objective errors and judgment calls. Writes a corrected copy without touching the original or its timecodes. Tuned for Spanish, voseo included; works for any language faster-whisper supports. Not for creating captions from scratch — that is caption-creator and the per-client caption skills."
 ---
 
 # Subtitle Audit
@@ -258,7 +258,7 @@ ORTOGRAFÍA  (objetivo, nada que decidir)
 PUNTUACIÓN  (objetivo)
   <tabla antes → después>
 
-CRITERIO — decidís vos
+CRITERIO — decides tú
   <antes → después, con el porqué y la alternativa>
 
 🔔 ESCUCHAR  (<n> puntos, el audio no se resuelve solo)

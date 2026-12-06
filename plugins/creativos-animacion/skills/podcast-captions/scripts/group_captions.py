@@ -442,7 +442,7 @@ def measure(d, words, dom):
     if out is None:
         sys.exit(T("no pude medir las palabras: Node.js no está instalado (run_gates.py --doctor)", "could not measure the words: Node.js is not installed (run_gates.py --doctor)"))
     if out.returncode == 4:
-        sys.exit(T("no hay CSS de captions en index.html para .%s — escribí primero el DOM y el CSS del "
+        sys.exit(T("no hay CSS de captions en index.html para .%s — escribe primero el DOM y el CSS del "
                  "estilo de la marca (<cliente>-brand/references/captions.md): %s",
                    "no caption CSS in index.html for .%s — first write the DOM and the CSS of the "
                  "brand's style (<client>-brand/references/captions.md): %s")
@@ -453,7 +453,7 @@ def measure(d, words, dom):
     data = json.loads(out.stdout.strip().splitlines()[-1])
     if not data.get("loaded"):
         sys.exit(T("la fuente de los captions (%s) no cargó en la página — medir con otra fuente da números "
-                 "falsos; revisá el <link>/@font-face del proyecto",
+                 "falsos; revisa el <link>/@font-face del proyecto",
                    "the caption font (%s) did not load on the page — measuring with another font gives false "
                  "numbers; check the project's <link>/@font-face") % data.get("font"))
     return data
@@ -550,7 +550,7 @@ def main():
         if wtm["status"] == "energy-only":
             report.append(T("OJO: sin la pasada sobre la voz (%s) los tiempos son los de transcript.json, solo "
                           "corregidos en las pausas — pueden ir corridos hasta 1.5 s dentro de una frase; "
-                          "instalá faster-whisper (run_gates.py --doctor)",
+                          "instala faster-whisper (run_gates.py --doctor)",
                             "WARNING: without the voice pass (%s) the times are transcript.json's, corrected only "
                           "at the pauses — they can be off by up to 1.5 s inside a sentence; "
                           "install faster-whisper (run_gates.py --doctor)") % wtm["why"])
@@ -996,7 +996,7 @@ def main():
                      len(beats)))
     if vp and vp.get("limited"):
         report.append(T("OJO: %s lleva una cama o ruido bajo la voz (el décimo más silencioso queda a %.1f dB del "
-                      "umbral): hay pausas que no se ven y las tarjetas no se parten en ellas — poné la voz limpia "
+                      "umbral): hay pausas que no se ven y las tarjetas no se parten en ellas — pon la voz limpia "
                       "de este corte como voice.wav en la carpeta del proyecto",
                         "WARNING: %s has a bed or noise under the voice (the quietest tenth sits %.1f dB from the "
                       "threshold): some pauses are not seen and the cards do not split at them — put the clean voice "

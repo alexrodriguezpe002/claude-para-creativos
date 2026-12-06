@@ -183,7 +183,7 @@ def install_playwright(quiet=False):
     """
     npm = npm_command()
     if not npm:
-        return False, T("npm no está: instalá Node.js (nodejs.org, versión LTS) y volvé a correr --doctor",
+        return False, T("npm no está: instala Node.js (nodejs.org, versión LTS) y vuelve a correr --doctor",
                         "npm is missing: install Node.js (nodejs.org, the LTS version) and run --doctor again")
     dest = node_dir()
     try:

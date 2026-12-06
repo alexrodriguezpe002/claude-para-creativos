@@ -87,7 +87,7 @@ def exe(name):
 def tool(name):
     f = exe(name)
     if not f:
-        raise Stop(T("No encuentro %s. Corré `audio_clean.py doctor`." % name,
+        raise Stop(T("No encuentro %s. Corre `audio_clean.py doctor`." % name,
                      "%s is not installed (or not on PATH). Run `audio_clean.py doctor`." % name))
     return f
 
@@ -101,7 +101,7 @@ def run(args, check=True, cwd=None, data=None):
         else:
             r = subprocess.run(args, capture_output=True, encoding="utf-8", errors="replace", cwd=cwd)
     except FileNotFoundError:
-        raise Stop(T("No pude arrancar `%s`. Corré `audio_clean.py doctor`." % args[0],
+        raise Stop(T("No pude arrancar `%s`. Corre `audio_clean.py doctor`." % args[0],
                      "Could not start `%s`. Run `audio_clean.py doctor`." % args[0]))
     if check and r.returncode:
         err = r.stderr if isinstance(r.stderr, str) else (r.stderr or b"").decode("utf-8", "replace")

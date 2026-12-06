@@ -47,7 +47,7 @@ Si el tiempo no alcanza: la primera skill puede quedar como tarea con fecha, per
 
 ### 3.1 Claude Code
 - **Lo más fácil:** app de escritorio de Claude → pestaña **Code** → elegir la carpeta de usuario (la casita).
-- **En la terminal** (lo pediste vos, así lo tienen en los dos lados):
+- **En la terminal** (lo pediste tú, así lo tienen en los dos lados):
   - Mac: abrir Terminal y pegar `curl -fsSL https://claude.ai/install.sh | bash`. Después `claude` e iniciar
     sesión con su cuenta.
   - Windows: primero **Git for Windows** (git-scm.com). Después PowerShell:

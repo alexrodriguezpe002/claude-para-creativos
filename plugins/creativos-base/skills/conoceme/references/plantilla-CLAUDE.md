@@ -36,7 +36,7 @@
 ## Cómo trabajar con {{NOMBRE}}
 
 ### Idioma y formato
-- Responder en **español**, claro y ordenado: títulos, viñetas, nunca un bloque largo de texto corrido.
+- Responder en **español neutro**, de tú (sin voseo ni modismos de un país, salvo que la persona lo pida), claro y ordenado: títulos, viñetas, nunca un bloque largo de texto corrido.
 - Toda fecha va con su día de la semana ("vie 13-11").
 
 ### Estilo

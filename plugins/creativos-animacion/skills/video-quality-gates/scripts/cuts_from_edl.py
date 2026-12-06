@@ -213,7 +213,7 @@ def read_fcpxml(path, sequence=None):
     except (OSError, ET.ParseError) as e:
         raise InputError(T("no pude leer %s como FCPXML: %s", "could not read %s as FCPXML: %s") % (path, e))
     if root.tag != "fcpxml":
-        hint = T(" (es XML de Premiere/xmeml: exportá FCPXML o EDL desde Descript)", " (it is Premiere XML/xmeml: export FCPXML or EDL from Descript)") if root.tag == "xmeml" else ""
+        hint = T(" (es XML de Premiere/xmeml: exporta FCPXML o EDL desde Descript)", " (it is Premiere XML/xmeml: export FCPXML or EDL from Descript)") if root.tag == "xmeml" else ""
         raise InputError(T("%s no es un FCPXML (raíz <%s>)%s", "%s is not an FCPXML (root <%s>)%s") % (path, root.tag, hint))
     seqs = [(proj.get("name") or "", seq) for proj in root.iter("project") for seq in proj.findall("sequence")]
     if not seqs:
@@ -225,7 +225,7 @@ def read_fcpxml(path, sequence=None):
         if not pick:
             raise InputError(T("no hay un proyecto «%s». Hay: %s", "no project “%s” found. Available: %s") % (sequence, " · ".join(n or T("(sin nombre)", "(unnamed)") for n, _ in seqs)))
     elif len(seqs) > 1:
-        raise InputError(T("el FCPXML tiene %d proyectos; elegí uno con --sequence: %s", "the FCPXML has %d projects; pick one with --sequence: %s")
+        raise InputError(T("el FCPXML tiene %d proyectos; elige uno con --sequence: %s", "the FCPXML has %d projects; pick one with --sequence: %s")
                          % (len(seqs), " · ".join(n or T("(sin nombre)", "(unnamed)") for n, _ in seqs)))
     else:
         pick = seqs

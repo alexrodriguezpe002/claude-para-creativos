@@ -398,7 +398,7 @@ def main(argv=None):
     if args.cmd == "find":
         root, hits = find_projects(args.client, args.words, cfg)
         if not root or not root.is_dir():
-            print(T("no encuentro la carpeta de %s (%s) — revisá video_config.py show",
+            print(T("no encuentro la carpeta de %s (%s) — revisa video_config.py show",
                     "cannot find the folder of %s (%s) — check video_config.py show") % (CLIENTS[args.client], root))
             return 2
         for h in hits:
@@ -425,7 +425,7 @@ def main(argv=None):
     if args.cmd == "music":
         d = music_dir(args.client, cfg)
         if not d:
-            print(T("no sé dónde están las canciones de %s en este computador (%s): preguntale al usuario y\n"
+            print(T("no sé dónde están las canciones de %s en este computador (%s): pregúntale al usuario y\n"
                     "  video_config.py set-music %s \"<carpeta>\"",
                     "where the songs of %s are on this computer is not set (%s): ask the user, then\n"
                     "  video_config.py set-music %s \"<folder>\"")

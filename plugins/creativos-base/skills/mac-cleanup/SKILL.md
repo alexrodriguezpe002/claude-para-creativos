@@ -1,6 +1,6 @@
 ---
 name: mac-cleanup
-description: Libera espacio en el disco interno del Mac del usuario — solo la computadora, sin tocar discos externos. Encuentra y borra cachés de aplicaciones, cachés de versiones de Adobe que ya no están instaladas (el pozo más grande, suelen ser decenas de GB), cachés de npm, logs, temporales y modelos descargados que ya nadie usa. Usar cuando el usuario pida "limpiá mi computadora", "liberá espacio en la Mac", "limpiá el caché", "se me llenó el disco", "no tengo espacio", "borrá lo que no sirve de mi compu", o cualquier variante sobre liberar espacio SIN mencionar discos externos. Si el usuario quiere incluir los discos conectados, usar full-cleanup en su lugar. Borra sola lo 100% regenerable y pregunta por todo lo demás.
+description: Libera espacio en el disco interno del Mac del usuario — solo la computadora, sin tocar discos externos. Encuentra y borra cachés de aplicaciones, cachés de versiones de Adobe que ya no están instaladas (el pozo más grande, suelen ser decenas de GB), cachés de npm, logs, temporales y modelos descargados que ya nadie usa. Usar cuando el usuario pida "limpia mi computadora", "liberá espacio en la Mac", "limpia el caché", "se me llenó el disco", "no tengo espacio", "borra lo que no sirve de mi compu", o cualquier variante sobre liberar espacio SIN mencionar discos externos. Si el usuario quiere incluir los discos conectados, usar full-cleanup en su lugar. Borra sola lo 100% regenerable y pregunta por todo lo demás.
 ---
 
 # Limpieza del Mac

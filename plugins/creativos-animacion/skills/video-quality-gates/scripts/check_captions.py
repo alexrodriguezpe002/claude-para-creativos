@@ -737,7 +737,7 @@ def _pause_check(res, vp, caps, beats, cuts, duration, pz):
                    "the measured audio (%s) has a bed or a constant noise under the voice: its quietest "
                  "tenth is %.1f dB from the pause threshold (with a bed, 0.5–2.2 dB in CLA ep4; with the clean "
                  "voice, 6 dB or more) — there may be pauses I did not see") % (vp["source"], vp.get("margin", 0.0)),
-                 T("poné la voz limpia de este corte en la carpeta del proyecto como voice.wav "
+                 T("pon la voz limpia de este corte en la carpeta del proyecto como voice.wav "
                  "(ffmpeg -i <export> -vn voice.wav, o la de AUDIO RENDERS) y se mide sobre ella",
                    "put the clean voice of this cut in the project folder as voice.wav "
                  "(ffmpeg -i <export> -vn voice.wav, or the one from AUDIO RENDERS) and it gets measured on that"))
@@ -907,7 +907,7 @@ def _timing_check(res, caps, beats, cuts, wt, tcfg, early_by_pause):
         # a bed under the measured voice hides the pauses the measurement anchors to: report, do not block
         res.warn("caption-late-bed",
                  T("%d tarjeta(s) aparecen más de %.2fs después de su primera palabra — medido sobre un audio con cama "
-                 "debajo, sin pausas donde anclar: poné la voz limpia (voice.wav) y vuelve a ser FAIL",
+                 "debajo, sin pausas donde anclar: pon la voz limpia (voice.wav) y vuelve a ser FAIL",
                    "%d card(s) appear more than %.2fs after their first word — measured on audio with a bed "
                  "underneath, with no pauses to anchor to: add the clean voice (voice.wav) and it becomes a FAIL again")
                  % (len(late_f), float(cfg["late_fail"])),
@@ -924,7 +924,7 @@ def _timing_check(res, caps, beats, cuts, wt, tcfg, early_by_pause):
                  T("%d tarjeta(s) aparecen más de %.2fs después de que se dice su primera palabra", "%d card(s) appear more than %.2fs after their first word is said")
                  % (len(late_f), float(cfg["late_fail"])),
                  " · ".join(x for _, x in sorted(late_f, reverse=True)[:6])
-                 + T(" — re-agrupá con group_captions.py (abre cada tarjeta en la voz medida)", " — regroup with group_captions.py (it opens each card on the measured voice)"))
+                 + T(" — re-agrupa con group_captions.py (abre cada tarjeta en la voz medida)", " — regroup with group_captions.py (it opens each card on the measured voice)"))
     if late_w:
         res.warn("caption-late-near",
                  T("%d tarjeta(s) entre %.2f y %.2fs tarde", "%d card(s) between %.2f and %.2fs late") % (len(late_w), float(cfg["late_warn"]),
@@ -960,7 +960,7 @@ def _timing_check(res, caps, beats, cuts, wt, tcfg, early_by_pause):
                  "(%s): dentro de una frase pueden ir corridos hasta 1.5 s",
                    "the word times are the ones from transcript.json anchored to the voice, without re-listening "
                  "(%s): within a phrase they can be off by up to 1.5 s") % wt.get("why"),
-                 T("instalá faster-whisper (run_gates.py --doctor) y volvé a correr el gate", "install faster-whisper (run_gates.py --doctor) and run the gate again"))
+                 T("instala faster-whisper (run_gates.py --doctor) y vuelve a correr el gate", "install faster-whisper (run_gates.py --doctor) and run the gate again"))
 
 
 # ── A card that crosses a jump cut of the same shot ─────────────────────────

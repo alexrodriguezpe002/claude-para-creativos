@@ -186,7 +186,7 @@ def cmd_doctor(a):
          "" if sys.version_info >= (3, 8) else T("necesita 3.8+", "needs 3.8+"))
     for prog in ("ffmpeg", "ffprobe"):
         p = exe(prog)
-        line(bool(p), prog, p or T("instalá ffmpeg (Windows: winget install Gyan.FFmpeg; Mac: brew install ffmpeg)",
+        line(bool(p), prog, p or T("instala ffmpeg (Windows: winget install Gyan.FFmpeg; Mac: brew install ffmpeg)",
                                    "install ffmpeg (Windows: winget install Gyan.FFmpeg; Mac: brew install ffmpeg)"))
         ok &= bool(p)
     if exe("ffmpeg"):
@@ -207,7 +207,7 @@ def cmd_doctor(a):
             np_ = importlib.import_module("numpy")
         except ImportError:
             np_ = None
-    line(bool(np_), "numpy", getattr(np_, "__version__", "") if np_ else T("corré doctor --fix", "run doctor --fix"))
+    line(bool(np_), "numpy", getattr(np_, "__version__", "") if np_ else T("corre doctor --fix", "run doctor --fix"))
     ok &= bool(np_)
     spec = engines.deep_filter_spec()
     if not spec:

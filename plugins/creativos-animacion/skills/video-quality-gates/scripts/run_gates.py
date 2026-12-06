@@ -130,8 +130,8 @@ def main():
     if failed:
         print(T("\033[31mBLOQUEADO\033[0m  %s  ·  falla: %s", "\033[31mBLOCKED\033[0m  %s  ·  failed: %s")
               % (os.path.basename(project), ", ".join(failed)))
-        print(T("No sigas por tu cuenta: arreglá lo que se pueda arreglar sin cambiar", "Do not carry on alone: fix what can be fixed without changing"))
-        print(T("una decisión creativa, y para el resto sacá el frame y preguntale al usuario", "a creative decision, and for the rest grab the frame and ask the user"))
+        print(T("No sigas por tu cuenta: arregla lo que se pueda arreglar sin cambiar", "Do not carry on alone: fix what can be fixed without changing"))
+        print(T("una decisión creativa, y para el resto saca el frame y pregúntale al usuario", "a creative decision, and for the rest grab the frame and ask the user"))
         print(T("(video-quality-gates SKILL.md, «The loop»).", "(video-quality-gates SKILL.md, “The loop”)."))
     else:
         print(T("\033[32mLIMPIO\033[0m  %s  ·  %d gates", "\033[32mCLEAN\033[0m  %s  ·  %d gates") % (os.path.basename(project), len(ran)))
