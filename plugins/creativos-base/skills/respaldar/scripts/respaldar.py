@@ -57,7 +57,8 @@ LOCK_VIEJO = 3600                    # un candado de respaldo en curso más viej
 MEDIA = {".mp4", ".mov", ".wav", ".mp3", ".m4a", ".webm", ".aac", ".mxf", ".aiff", ".aif", ".mkv", ".avi",
          ".m4v", ".flac", ".ogg", ".prproj", ".aep", ".psd", ".zip", ".dmg", ".pkg", ".exe", ".msi"}
 JUNK_DIRS = {"node_modules", "__pycache__", ".venv", "venv", ".git", ".hyperframes", "renders", "RENDERS",
-             "MATERIAL", ".cache", "cache", ".next", "dist", "site-packages"}
+             "MATERIAL", ".cache", "cache", ".next", "dist", "site-packages",
+             ".staging", ".trash"}  # sobras de la sincronización de skills (rutas demasiado largas para Windows)
 JUNK_FILES = {".DS_Store", ".credentials.json", "Thumbs.db", "desktop.ini"}
 MAX_FILE = 20 * 1024 * 1024
 MAX_SESION = 45 * 1024 * 1024  # GitHub rechaza desde 100 MB
@@ -291,7 +292,7 @@ def armar_claude(personal):
                 copy_tree(p, dst / n)
         elif n == "skills":
             for s in sorted(p.iterdir()):
-                if s.is_dir():  # también las skills instaladas como enlace: se copia lo que apuntan
+                if s.is_dir() and s.name not in JUNK_DIRS:  # también las skills instaladas como enlace: se copia lo que apuntan
                     copy_tree(s, dst / "skills" / s.name, seguir_link=True)
                     n_skills += 1
         else:
